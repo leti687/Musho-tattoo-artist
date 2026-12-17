@@ -1,0 +1,96 @@
+:root {
+    --barras: #171513;
+    --fondo: #E8D8C5;
+    --botones: #722D2A;
+    --enlaces: #F0E5D8;
+    --texto-secundario: #A99A8B;
+}
+
+/* BARRA COMPLETA */
+
+.header{
+    background-color: var(--barras);
+    padding: 0.8rem 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 100;
+
+}
+
+/* CONTENEDOR FLEX */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 1.5rem;
+}
+
+/* LOGO */
+
+.logo img {
+    height: 55px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+    transform: scale(1.05);
+}
+
+/* MENU */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-boton {
+    position: relative;
+    display: inline-block;
+    color: var(--enlaces);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 0.5rem 0;
+    transition: color 0.3s ease;
+}
+
+.nav-boton::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--botones);
+    transition: width 0.3s ease;
+}
+
+.nav-boton:hover {
+    color: var(--fondo);
+}
+
+.nav-boton:hover::after {
+    width: 100%;
+}
+
+/* WHATSAPP */
+
+.whatsapp img {
+    height: 32px;
+    width: 32px;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp:hover img {
+    transform: scale(1.15);
+}
+
